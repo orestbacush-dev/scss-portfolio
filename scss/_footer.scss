@@ -1,0 +1,42 @@
+@use "variables";
+.footer {
+  background: variables.$bg-dark;
+  padding: 60px 0;
+
+  &-logo {
+    display: inline-block;
+    margin-bottom: 20px;
+    font-family: variables.$font-logo;
+    font-size: 26px;
+    font-weight: 700;
+
+    &-web { color: variables.$accent-color; }
+    &-studio { color: variables.$white; }
+  }
+
+  &-address {
+    font-style: normal;
+
+    &-item:not(:last-child) {
+      margin-bottom: 9px;
+    }
+
+    &-local {
+      color: variables.$white;
+      font-size: 14px;
+      line-height: 1.71;
+      transition: color variables.$transition-main;
+
+      &:hover { color: variables.$accent-color; }
+    }
+
+    &-link {
+      color: rgba(255, 255, 255, 0.6);
+      font-size: 14px;
+      line-height: 1.71;
+      transition: color variables.$transition-main;
+
+      &:hover { color: variables.$accent-color; }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+@use "variables";
+.header {
+  padding: 25px 0;
+  border-bottom: 1px solid variables.$border-color;
+
+  &-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+
+.logo {
+  &-link {
+    font-family: variables.$font-logo;
+    font-size: 26px;
+    font-weight: 700;
+    line-height: 1.19;
+    letter-spacing: 0.03em;
+  }
+
+  &-web { color: variables.$accent-color; }
+  &-studio { color: #000; }
+}
+
+.nav-link {
+  color: variables.$text-main;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.14;
+  letter-spacing: 0.02em;
+  transition: color variables.$transition-main;
+
+  &:hover {
+    color: variables.$accent-color;
+  }
+}
+}
+.header-address {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+
+  .header-contact {
+    color: variables.$text-grey;
+    transition: color variables.$transition-main;
+
+    &:hover {
+      color: variables.$accent-color;
+    }
+  }
+}
+}
